@@ -1,2 +1,2 @@
 # Milkbunga-explore-repo
-Official (Milkbunga)[github.com/eliyaabouei-cloud/milkbunga] Theme Repo
+Official (Milkbunga)[https://github.com/eliyaabouei-cloud/milkbunga] Theme Repo
